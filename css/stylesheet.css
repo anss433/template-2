@@ -551,6 +551,11 @@ position: relative;
     padding: 10px;
     font-variant-caps: all-petite-caps;
 }
+@media (max-width:400px) {
+  .portfolio .container .shuflle {
+    gap: 20px;
+  }
+}
 .portfolio .portfolio-content {
   display: flex;
   flex-wrap: wrap;
@@ -1267,6 +1272,23 @@ top: 0;
   background-color: var(--main-color);
   border-color: white white white var(--main-color);
   color: white;
+
+}
+
+@media (max-width: 420px) {
+  .subscription form {
+    display: block;
+    gap: 10px;
+  }
+  .subscription form input {
+    width: 100%;
+    border-right-color: white;
+
+  }
+  .subscription form button {
+    border-left-color: white;
+    margin-top: 20px;
+  }
 
 }
 /* end subscribe */
